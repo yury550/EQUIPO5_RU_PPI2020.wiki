@@ -29,17 +29,17 @@
 # Picht
 ## Buenas tardes el nombre de mis compañeras es Yury Jiménez peña, Daniela Mendoza y mi persona Danna Múnera, el día de hoy vamos a presentar nuestro proyecto HiAgua 
 
-Esta idea surgió gracias a la problemática en las alzas del agua potable en los hogares. Además de eso hemos evidenciado como las personas hacen un mal uso de este recurso
+## esta idea surgió gracias a la problemática en las alzas del agua potable en los hogares. Además de eso hemos evidenciado como las personas hacen un mal uso de este recurso
 
-mis compañeras y yo sabemos que las salsas del agua potable no son sólo un problema nacional sino mundial que trae consecuencias a millones de familias
+## mis compañeras y yo sabemos que las salsas del agua potable no son sólo un problema nacional sino mundial que trae consecuencias a millones de familias
 
-cuatro de cada 10 litros de agua potable que se produce en Colombia se pierden por rebosamiento o fuga de los tanques, por deterioro de las redes, por conexiones ilegales o por errores en la medición.
-en promedio seria un 43% del agua 
+## cuatro de cada 10 litros de agua potable que se produce en Colombia se pierden por rebosamiento o fuga de los tanques, por deterioro de las redes, por conexiones ilegales o por errores en la medición.
+## en promedio seria un 43% del agua 
 
-Por medio de un aplicativo móvil al cual llamamos HiAgua se va a generar una alerta a una persona del hogar el cual indique que ha estado malgastando y consumiendo agua de más 
+## Por medio de un aplicativo móvil al cual llamamos HiAgua se va a generar una alerta a una persona del hogar el cual indique que ha estado malgastando y consumiendo agua de más 
 
-¿Cómo lo lograremos? Realizando propuestas concretas que ayuda a las comunidades
-ofrecer a los hogares concientización acerca del mal uso indebido que están haciendo con el agua y los efectos que esté trae 
+## ¿Cómo lo lograremos? Realizando propuestas concretas que ayuda a las comunidades
+## ofrecer a los hogares concientización acerca del mal uso indebido que están haciendo con el agua y los efectos que esté trae 
 
-Por qué se diferencia? 
-HiAgua es una aplicación, diferente ya que se va a tener en cuenta piñones o propuestas por parte de las comunidades que ayudará a un procesamiento y utilización de nuestra aplicación y así generar soluciones para todo sin pasar por alto sus necesidades.
+## Por qué se diferencia? 
+## HiAgua es una aplicación, diferente ya que se va a tener en cuenta piñones o propuestas por parte de las comunidades que ayudará a un procesamiento y utilización de nuestra aplicación y así generar soluciones para todo sin pasar por alto sus necesidades.
