@@ -21,8 +21,7 @@
 
 
 # Tablero de visión del producto
-![](https://i.ibb.co/3p5PJLT/IMG-20200723-WA0012.jpg)
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/yFQJ8pw/Captura.png" alt="Captura" border="0"></a>
 
 # Validación
 ![](https://i.ibb.co/yXM1svR/IMG-20200723-WA0013.jpg)
